@@ -1,0 +1,84 @@
+@charset "UTF-8";
+
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: blue;
+  padding: 30px;
+}
+
+.app{
+  max-width: 600px;
+  margin: 0 auto 300px;
+  background-color: rgb(182, 182, 225);
+  padding: 20px 30px;
+  border-radius: 10px;
+}
+
+h1{
+  text-align: center;
+}
+
+h2{
+  margin-bottom: 10px;
+}
+
+p{
+  margin: 10px 0;
+}
+
+input{
+  box-sizing: border-box;
+}
+
+button{
+  background-color: #062805;
+  color:#fff;
+  padding: 5px 10px;
+  border: none;
+  cursor:pointer;
+  border-radius: 3px;
+  margin: 1px
+}
+
+button:hover{
+  background-color: #358732;
+}
+
+input#completar{
+  width: 10%;
+  margin-right: 20px;
+  height: 16px;
+  width: 16px;
+}
+
+button#excluir{
+  background-color: red;
+}
+
+
+.to-do{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  box-shadow: 0 0 10px black;
+  padding:10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+input, select{
+  padding: 5px;
+  margin-bottom:10px;
+  border: 1px solid #DDD;
+  border-radius: 3px;
+  width: 100%;
+}
+
+.filter, .search{
+  border-bottom: 1px solid black;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+}
+
